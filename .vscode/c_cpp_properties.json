@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "STM32F103",
+            "compilerPath": "F:/C_Drive/msys64/ucrt64/bin/arm-none-eabi-gcc.exe",
+            "compilerArgs": ["-mcpu=cortex-m3", "-mthumb"],
+            "intelliSenseMode": "gcc-arm",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "defines": [
+                "STM32F103xB",
+                "__ARM_ARCH_7M__"
+            ],
+            "includePath": [
+                "${workspaceFolder}/**"
+            ]
+        }
+    ],
+    "version": 4
+}
